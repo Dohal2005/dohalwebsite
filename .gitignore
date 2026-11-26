@@ -1,0 +1,5 @@
+# OS/editor files
+# Keep personal media local
+.DS_Store
+Thumbs.db
+*.zip
